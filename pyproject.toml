@@ -8,4 +8,11 @@ dependencies = [
     "fastapi>=0.123.10",
     "uvicorn>=0.38.0",
     "python-multipart>=0.0.6",
+    "caainp-csm",
+    "caainp-cvm",
 ]
+
+[tool.uv.sources]
+caainp-csm = { git = "https://github.com/caainp/caainp-csm.git" }
+caainp-cvm = { git = "https://github.com/caainp/caainp-cvm.git" }
+
