@@ -1,0 +1,9 @@
+# Vercel이 uv 대신 pip를 사용하도록 uv 관련 파일 제외
+# 이 파일들이 업로드되지 않으면 Vercel은 requirements.txt와 pip를 사용합니다
+; pyproject.toml
+; uv.lock
+; .venv
+; __pycache__
+; *.pyc
+; tests/
+; images/
