@@ -10,7 +10,7 @@ caainp-csm @ git+https://github.com/caainp/caainp-csm.git@e3d6db43435f1744470a87
     # via
     #   caanip-backend (pyproject.toml)
     #   caainp-cvm
-caainp-cvm @ git+https://github.com/caainp/caainp-cvm.git@1bcfd143c5f56ef548e98bdee009ca8c4e7ea5dd
+caainp-cvm @ git+https://github.com/caainp/caainp-cvm.git@99fcde434ab55b951527d2cdd51dc196cb5fe6db
     # via caanip-backend (pyproject.toml)
 certifi==2025.11.12
     # via requests
@@ -201,7 +201,7 @@ tokenizers==0.22.1
     # via
     #   caainp-cvm
     #   transformers
-torch==2.9.1
+torch==2.9.1+cpu
     # via
     #   caainp-cvm
     #   easyocr
