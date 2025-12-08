@@ -2,7 +2,7 @@ from pathlib import Path
 import sys
 
 # 현재 파일 위치: .../nav/caanip-backend/nav_bridge.py
-THIS_DIR = Path(__file__).resolve().parent
+THIS_DIR = Path(__file__).resolve().parent.parent
 BACKEND_ROOT = THIS_DIR              # .../caanip-backend
 
 from caainp_csm.graph_4f import Graph4F
@@ -17,7 +17,7 @@ def quick_test():
     실제 FastAPI 코드에서는 init_plan / compute_nav_output만 가져다 쓰면 됨.
     """
     
-    plan = init_plan(
+    plan, _ = init_plan(
         user_text="401에서 410호까지 이동",
         start_room=401,
     )

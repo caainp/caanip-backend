@@ -1,9 +1,4 @@
 {
-  "build": {
-    "env": {
-      "UV_NO_VERIFY_HASHES": "true"
-    }
-  },
   "rewrites": [
     { "source": "/(.*)", "destination": "/api" }
   ]

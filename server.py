@@ -2,7 +2,6 @@ from fastapi import FastAPI, Request, Response
 from datetime import datetime
 from routes.navigation import router as navigation_router
 from routes.cookie import router as cookie_router
-import uuid
 
 app = FastAPI()
 
