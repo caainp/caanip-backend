@@ -1,3 +1,13 @@
+---
+title: CAAINP Backend
+emoji: 🧭
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+license: mit
+---
+
 # caanip-backend
 
 ## 개요
