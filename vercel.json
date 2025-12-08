@@ -1,5 +1,6 @@
 {
-  "buildCommand": "bash prepare-requirements.sh && pip install --disable-pip-version-check --no-cache-dir -r requirements.txt",
-  "installCommand": "bash prepare-requirements.sh && pip install --disable-pip-version-check --no-cache-dir -r requirements.txt"
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api" }
+  ]
 }
 
