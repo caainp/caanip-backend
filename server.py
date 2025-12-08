@@ -1,8 +1,14 @@
-from fastapi import FastAPI, UploadFile, File, Form
+from fastapi import FastAPI, Request, Response
 from datetime import datetime
-from mock_responses import generate_mock_navigation_response
+from routes.navigation import router as navigation_router
+from routes.cookie import router as cookie_router
+import uuid
 
 app = FastAPI()
+
+# 라우터 등록
+app.include_router(navigation_router)
+app.include_router(cookie_router)
 
 @app.get("/api/health")
 def health_check():
@@ -10,13 +16,4 @@ def health_check():
         "status": "healthy",
         "timestamp": datetime.now().isoformat(),
         "service": "caanip-backend"
-    }   
-
-@app.post("/api/navigation/step")
-async def navigation_step(
-    request_text: str = Form(..., description="자연어 요청"),
-    image: UploadFile = File(..., description="이미지"),
-):
-    await image.read()
-    response = generate_mock_navigation_response()
-    return response
+    }
